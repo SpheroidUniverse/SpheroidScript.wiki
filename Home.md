@@ -3,9 +3,9 @@
 ## Scene Graph API
 
 ### Classes
-* [Node](AR/Node.md)
-* [ModelNode](AR/ModelNode.md)
-* [Model](AR/Model.md)
+* [Node](AR/Node)
+* [ModelNode](AR/ModelNode)
+* [Model](AR/Model)
 
 ## UI API
 
