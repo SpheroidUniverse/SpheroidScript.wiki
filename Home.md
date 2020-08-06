@@ -1,11 +1,11 @@
-# Spheroid Script documentation
+# Spheroid Script documentation2
 
 ## Scene Graph API
 
 ### Classes
-* [[Node]]
-* [[ModelNode]]
-* [[Model]]
+* [Node](AR/Node.md)
+* [ModelNode](AR/ModelNode.md)
+* [Model](AR/Model.md)
 
 ## UI API
 
