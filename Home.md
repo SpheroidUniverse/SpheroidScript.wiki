@@ -10,13 +10,13 @@
 ## UI API
 
 ### Classes
-* Page
-* Container
-* Image
-* Text
+* [[Page]]
+* [[Container]]
+* [[Image]]
+* [[Text]]
 
 ## Spheroid SQL
-* SELECT
-* INSERT
-* UPDATE
-* DELETE
+* [[select]]
+* [[insert]]
+* [[update]]
+* [[delete]]
