@@ -1,8 +1,9 @@
 # Spheroid Script documentation
 ## Scene Graph API
 ### Classes
-* Node
-* ModelNode
+* [[Node]]
+* [[ModelNode]]
+* [[Model]]
 ## UI API
 ### Classes
 * Page
